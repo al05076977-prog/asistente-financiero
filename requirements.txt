@@ -1,10 +1,2 @@
 streamlit
 requests
-flask
-gunicorn
-tensorflow
-scikit-learn
-joblib
-nltk
-numpy
-pillow
